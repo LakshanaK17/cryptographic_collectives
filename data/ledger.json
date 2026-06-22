@@ -1,0 +1,101 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-06-22T12:46:13.923224+00:00",
+    "event_type": "GENESIS",
+    "actor": "system",
+    "document_id": null,
+    "payload": {
+      "message": "SecureDoc Chain ledger created"
+    },
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce": "adca0715",
+    "block_hash": "6a65b46c79d45a7d0bb8d1fac5a3246a8989c50a0ac400ebb67117b5ee141385"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-06-22T12:47:09.477932+00:00",
+    "event_type": "CONTENT_REDACTED",
+    "actor": "Cryptographiccollective",
+    "document_id": "cc582775-470",
+    "payload": {
+      "filename": "doc1 (6).docx",
+      "classification": "Highly Confidential",
+      "content_action": "redact",
+      "content_label": "student records",
+      "pii_types": [
+        "email",
+        "iban",
+        "orcid"
+      ],
+      "reasons": [
+        "Sensitive content detected \u2014 strongest category: **student records** (student records (1 keyword hits)).",
+        "Personally identifiable information found: email, orcid, iban.",
+        "Policy decision: **redact** \u2014 PII and sensitive terms will be masked before encryption."
+      ],
+      "plaintext_hash": "2f649b9cfdbf3bd55d0c437bb7151149dfa5c21422046907090b10dfe251ef57",
+      "encrypted_hash": "187496549ff1257c7e5407f4d75abd4099e0baa92d1ffc7a828a987a3d74cdf2",
+      "version": 1,
+      "parent_document_id": null,
+      "redacted_before_storage": true
+    },
+    "previous_hash": "6a65b46c79d45a7d0bb8d1fac5a3246a8989c50a0ac400ebb67117b5ee141385",
+    "nonce": "863bf93e",
+    "block_hash": "e9f98caff9f2194f3018d7710df49b1080c09a1af4721964a7fa032c3fdcf803"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-06-22T12:47:25.715217+00:00",
+    "event_type": "ACCESS_GRANTED",
+    "actor": "Cryptographiccollective",
+    "document_id": "cc582775-470",
+    "payload": {
+      "recipient": "Team4",
+      "expires_at": "never"
+    },
+    "previous_hash": "e9f98caff9f2194f3018d7710df49b1080c09a1af4721964a7fa032c3fdcf803",
+    "nonce": "b03650b4",
+    "block_hash": "e98cbca31436718d68584d2ad06f11c2be233a66a08f12187d5b063eaa6de31c"
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-06-22T12:47:31.100111+00:00",
+    "event_type": "DOCUMENT_ACCESSED",
+    "actor": "Cryptographiccollective",
+    "document_id": "cc582775-470",
+    "payload": {
+      "result": "verified and decrypted",
+      "classification": "Highly Confidential"
+    },
+    "previous_hash": "e98cbca31436718d68584d2ad06f11c2be233a66a08f12187d5b063eaa6de31c",
+    "nonce": "cf131b5f",
+    "block_hash": "460eb9ca83486f30429314290266f575b7b9a0912be676bc81df2ed64088a7ca"
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-06-22T12:48:18.919185+00:00",
+    "event_type": "EXTERNAL_VERIFICATION",
+    "actor": "Cryptographiccollective",
+    "document_id": "cc582775-470",
+    "payload": {
+      "submitted_hash": "5ecc89c93dd58bc79a9d12341811d1427f7824733d169dc0a7f1c90928cad346",
+      "result": "MISMATCH"
+    },
+    "previous_hash": "460eb9ca83486f30429314290266f575b7b9a0912be676bc81df2ed64088a7ca",
+    "nonce": "c35df263",
+    "block_hash": "6d34990f6d865a04377c60f49eaec37ca8bc8fefd5239d9c6ec7ef51b4c452fd"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-06-22T12:48:46.007522+00:00",
+    "event_type": "ATTACK_SIMULATED",
+    "actor": "Team4",
+    "document_id": "cc582775-470",
+    "payload": {
+      "attack": "ciphertext byte modification"
+    },
+    "previous_hash": "6d34990f6d865a04377c60f49eaec37ca8bc8fefd5239d9c6ec7ef51b4c452fd",
+    "nonce": "e13fc487",
+    "block_hash": "ac5ad8b265f2925370ffec2293c0454b21afe6550ed0157903650aaa4987acac"
+  }
+]
