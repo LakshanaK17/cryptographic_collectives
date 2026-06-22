@@ -1,28 +1,23 @@
 [
   {
-    "document_id": "cc582775-470",
+    "document_id": "fbf39ddc-2a0",
     "original_name": "doc1 (6).docx",
     "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-    "owner": "Cryptographiccollective",
+    "owner": "Team4",
     "classification": "Highly Confidential",
     "description": "Test1",
-    "created_at": "2026-06-22T12:47:09.477003+00:00",
+    "created_at": "2026-06-22T13:20:39.246567+00:00",
     "plaintext_hash": "2f649b9cfdbf3bd55d0c437bb7151149dfa5c21422046907090b10dfe251ef57",
-    "encrypted_hash": "187496549ff1257c7e5407f4d75abd4099e0baa92d1ffc7a828a987a3d74cdf2",
-    "wrapped_key": "gAAAAABqOS7NK9EJtVxXH2UXg30BW8sxAODD1r_yWveFRntGQK1mwnt51xkuKjh_Vd-iJwZddRJTUG0oEcdmCyLpYu3Kw8y3DQa5kpyV_jSFZLwgkXK2cz_A3qf0c91t-OGYHl-u9f0h",
-    "storage_file": "cc582775-470_redacted.secure",
+    "encrypted_hash": "fab9a28e0a0a04c00f3b33ae964930eab02fd7a7c0703c15ffbc306374fad467",
+    "wrapped_key": "gAAAAABqOTanzz_KLFkv8iG1MD-9EDYgqcD2VsQK0qFr07imH-zeS9foO0-aQ2kkVSroOLcU1uk_ZzGrGBHdbvQ-SZlilkl6b5-1VExHVmJFvs402Zb3g7pRUqP6KSXRt_W4yDCuW0d6",
+    "storage_file": "fbf39ddc-2a0_redacted.secure",
     "allowed_users": [
-      "Cryptographiccollective",
       "Team4"
     ],
     "revoked_users": [],
     "user_grants": {
-      "Cryptographiccollective": {
-        "granted_at": "2026-06-22T12:47:09.477023+00:00",
-        "expires_at": null
-      },
       "Team4": {
-        "granted_at": "2026-06-22T12:47:25.714851+00:00",
+        "granted_at": "2026-06-22T13:20:39.246582+00:00",
         "expires_at": null
       }
     },
@@ -76,7 +71,7 @@
       "extraction": "docx_xml",
       "text_extracted": true,
       "text_length": 113,
-      "scanned_at": "2026-06-22T12:47:09.471837+00:00"
+      "scanned_at": "2026-06-22T13:20:39.242197+00:00"
     },
     "content_policy_action": "redact",
     "version": 1,
